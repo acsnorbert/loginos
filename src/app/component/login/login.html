@@ -1,0 +1,26 @@
+<body>
+    <section class="container">
+        <div class="login-container">
+            <div class="circle circle-one"></div>
+            <div class="form-container">
+                
+                <h1 class="opacity">Login</h1>
+                <form>
+                    <input type="text" id="name" placeholder="USERNAME" />
+                    <input type="password" id="password" placeholder="PASSWORD" />
+                    <div class="remember">
+                        <input class="form-check-input" type="checkbox" value="" id="rememberme">
+                    <label class="form-check-label " >Remember Me</label>
+                    </div>
+                    <button class="opacity" routerLink="/login" (click)="login()">SUBMIT</button>
+                </form>
+                <div class="register-forget opacity">
+                    <a routerLink="/registration">REGISTER</a>
+                    <a routerLink="/lostpass">FORGOT PASSWORD</a>
+                </div>
+            </div>
+            <div class="circle circle-two"></div>
+        </div>
+        <div class="theme-btn-container"></div>
+    </section>
+</body>

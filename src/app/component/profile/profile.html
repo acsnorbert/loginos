@@ -1,0 +1,26 @@
+<body>
+    <section class="container">
+        <div class="login-container">
+            <div class="circle circle-one"></div>
+            <div class="form-container">
+               
+                <h1 class="opacity">Profile</h1>
+                <form>
+                    <input type="text" id="name" placeholder="USERNAME" />
+                    <input type="email" id="email" placeholder="EMAIL ADDRESS" />
+                    <input type="text" id="phone" placeholder="PHONE"/>
+                    <input type="text" id="address" placeholder="ADDRESS"/>
+                    <input type="text" id="regdate" placeholder="REGISTRATION DATE"/>
+                    <input type="text" id="logdate" placeholder="LAST LOGIN DATE"/>
+
+                </form>
+                <div class="register-forget opacity">
+                    <a routerLink="/profile" (click)="save()">UPDATE PROFILE</a>
+
+                </div>
+            </div>
+            <div class="circle circle-two"></div>
+        </div>
+        <div class="theme-btn-container"></div>
+    </section>
+</body>
